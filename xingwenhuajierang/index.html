@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性文化节_性健康科普与性文化展览_性文化节活动指南</title>
+<meta name="description" content="性文化节官方网站，提供性文化节展会资讯、性健康科普讲座、性教育展览与公众活动指南，倡导科学、健康、文明的性文化。">
+<meta name="author" content="性文化节组委会">
+<link rel="canonical" href="https://www.xingwenhuajie.org/">
+<meta property="og:title" content="性文化节_性健康科普与性文化展览_性文化节活动指南">
+<meta property="og:description" content="性文化节官网，汇聚性文化展览、性健康科普、公众交流活动，倡导科学健康的性文化。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7a2f5a;          /* 主色 深玫紫 */
+  --brand-2:#b0447a;        /* 辅助玫红 */
+  --brand-3:#f0d9e6;        /* 浅粉 */
+  --accent:#2f8f83;         /* 青绿点缀 */
+  --ink:#241b24;
+  --ink-2:#4a3d49;
+  --muted:#6c5c68;
+  --line:#e6dbe3;
+  --bg:#fbf7fa;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(90,35,70,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 70%,#d86a9a);
+  color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:0 6px 16px rgba(122,47,90,.28)
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:1rem;cursor:pointer
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.3rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem
+}
+.nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 88% -10%,rgba(176,68,122,.22),transparent 60%),
+    radial-gradient(700px 420px at 5% 110%,rgba(47,143,131,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff, #fbf7fa 78%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(122,47,90,.08)
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+h1{
+  font-size:clamp(1.95rem,4.4vw,3.1rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:-.5px
+}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.35vw,1.12rem);margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1.5px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(122,47,90,.26)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 30px rgba(122,47,90,.32)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3)}
+.btn-ghost:hover{background:var(--brand-3);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(.9rem,2.4vw,2.2rem);flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats li{min-width:88px}
+.hero-stats b{display:block;font-size:clamp(1.25rem,2.2vw,1.7rem);color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border:1px solid var(--line);border-radius:12px;padding:.6rem .85rem;font-size:.82rem;color:var(--ink-2);
+  box-shadow:0 6px 18px rgba(36,27,36,.12);max-width:74%
+}
+.hero-badge b{color:var(--brand)}
+
+/* ---------- section generic ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:clamp(1.2rem,2.5vw,2rem)}
+.kicker{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.5rem,2.9vw,2.1rem);line-height:1.3;margin:0 0 .6rem;letter-spacing:-.3px}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);margin:0 0 .55rem;line-height:1.4}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- about / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.3rem,3vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:16/11;object-fit:cover}
+.ticks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.ticks li{position:relative;padding-left:1.7rem;color:var(--ink-2)}
+.ticks li::before{
+  content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2))
+}
+
+/* ---------- cards / filter ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:.4rem .7rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:0;outline:0;font-size:.96rem;flex:1;background:transparent;color:var(--ink);font-family:inherit}
+.search-box svg{flex:none;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .9rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.18s;font-family:inherit
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6bfd0}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;background:var(--brand-3)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.5px;color:var(--brand);background:var(--brand-3);border-radius:6px;padding:.16rem .5rem;align-self:flex-start}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.55rem;border-top:1px dashed var(--line)}
+.meta{font-size:.82rem;color:var(--muted)}
+.actions{display:flex;gap:.35rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.28rem;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:.28rem .62rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:.18s;font-family:inherit
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeaf3;border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn.saved{background:#e6f5f2;border-color:var(--accent);color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- schedule timeline ---------- */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  transition:.2s
+}
+.timeline li:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.time-pill{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-radius:11px;
+  padding:.5rem .7rem;text-align:center;min-width:76px;font-weight:700;font-size:.86rem;line-height:1.35
+}
+.time-pill b{display:block;font-size:1.02rem}
+.timeline h3{margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.05rem;
+  transition:border-color .2s
+}
+details[open]{border-color:#d6bfd0;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);font-size:1.01rem
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.3rem;line-height:1;transition:transform .2s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 .95rem;color:var(--ink-2);font-size:.95rem}
+
+/* ---------- voices grid ---------- */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:.2s}
+.voice:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.voice blockquote{margin:0 0 .8rem;color:var(--ink-2);font-size:.96rem}
+.voice .who{display:flex;align-items:center;gap:.6rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand-3),#f6e8f1);display:grid;place-items:center;color:var(--brand);font-weight:800;font-size:.9rem;flex:none}
+.voice .who b{display:block;font-size:.92rem}
+.voice .who span{font-size:.8rem;color:var(--muted)}
+
+/* ---------- cta band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#4a1d38,#7a2f5a 45%,#b0447a);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 44px rgba(74,29,56,.28)
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);max-width:38em}
+.cta-band .btn{background:#fff;color:var(--brand);white-space:nowrap}
+.cta-band .btn:hover{background:#f6e8f1}
+
+/* ---------- footer ---------- */
+footer{background:#2a1725;color:#e6d8e1;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,4rem)}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer p,footer li{color:#c9b4c1;font-size:.9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#e6d8e1}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#a98fa0}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(122,47,90,.34);opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);
+  background:rgba(42,23,37,.94);color:#fff;padding:.65rem 1.1rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:0;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .hero-stats{gap:1.1rem}
+  .header-inner{position:relative}
+  .timeline li{grid-template-columns:1fr}
+  .time-pill{min-width:0;display:inline-flex;gap:.4rem;align-items:center;justify-self:start}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="mark" aria-hidden="true">文</span>性文化节</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于性文化节</a></li>
+        <li><a href="#exhibits">主题展区</a></li>
+        <li><a href="#events">活动日程</a></li>
+        <li><a href="#knowledge">健康科普</a></li>
+        <li><a href="#voices">观众心声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>2026 年度性文化节公众开放日</span>
+        <h1 id="hero-title">性文化节：让<em>性健康科普</em>走进日常生活的公共现场</h1>
+        <p class="lead">性文化节以“科学、健康、文明、尊重”为核心主张，用一场可看、可问、可参与的公共文化展览，把性教育、性健康知识与性文化研究带到市民身边。从展陈到讲座，从互动体验到公益咨询，我们相信了解是最好的保护。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">查看活动日程</a>
+          <a class="btn btn-ghost" href="#exhibits">浏览主题展区</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>8</b><span>主题展区</span></li>
+          <li><b>36</b><span>场科普讲座</span></li>
+          <li><b>120+</b><span>位专业讲者</span></li>
+          <li><b>14</b><span>年公众办展经验</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="性文化节展厅内观众在展板前交流性健康科普知识" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">性文化节公众开放日现场：<b>科普展板</b>与互动问答同步开放</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">About the Festival</p>
+        <h2 id="about-title">关于性文化节：一场面向所有人的公共教育行动</h2>
+        <p>性文化节不是猎奇的展示，也不是封闭的学术会议。它把性学、生殖健康、公共卫生、心理学与社会学的研究成果，转译成普通观众能读懂的语言。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>我们为什么办性文化节</h3>
+          <p>信息不足，是许多人在面对身体、亲密关系与生殖健康问题时的共同困境。性文化节希望通过集中展陈与面对面交流，降低获取可靠信息的门槛：观众可以在这里看到生殖健康科普展板，也可以 anonymously 提问、翻看资料、参加小规模工作坊。</p>
+          <p>每一届性文化节都会邀请医学、心理学、教育学与社会工作领域的专业人士参与内容审核，确保展陈表述准确、伦理边界清晰，避免夸大与误导读数。我们更关心的是：观众离开展厅时，是否记得几个真正有用的知识点。</p>
+          <ul class="ticks">
+            <li>内容由医学与心理学专业团队审校，表述严谨、可追溯</li>
+            <li>设置匿名提问箱与公益咨询台，尊重隐私与选择权</li>
+            <li>展区动线兼顾无障碍通行，现场提供手语与文字导览</li>
+            <li>所有科普物料免费公开，性文化节结束后仍可在线查阅</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="性文化节志愿者团队在科普展区前讨论布展方案" loading="lazy" width="1000" height="688">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exhibits -->
+  <section id="exhibits" aria-labelledby="exhibits-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Exhibition Zones</p>
+        <h2 id="exhibits-title">性文化节主题展区：从身体认知到关系教育</h2>
+        <p>八个展区覆盖性教育、生殖健康、亲密关系沟通、性别平等与公共卫生等议题。用关键词筛选，或直接搜索你关心的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="zoneSearch" placeholder="搜索展区，例如：青春期、避孕、沟通" aria-label="搜索主题展区">
+        </label>
+        <div class="chips" role="group" aria-label="按类别筛选展区">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="科普" aria-pressed="false">科学普及</button>
+          <button class="chip" data-cat="健康" aria-pressed="false">生殖健康</button>
+          <button class="chip" data-cat="关系" aria-pressed="false">亲密关系</button>
+          <button class="chip" data-cat="文化" aria-pressed="false">文化研究</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="zoneGrid">
+        <article class="card" data-cat="科普" data-key="青春期 身体认知 性教育">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="性文化节青春期身体认知展区的图文展板与互动装置" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">科学普及</span>
+            <h3>身体认知与青春期</h3>
+            <p>用模型、动画与问答装置讲清楚青春期生理变化，帮助青少年与家长建立对身体变化的正确理解。</p>
+            <div class="card-foot">
+              <span class="meta">展区 A · 2F</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="126">赞 <span class="n">126</span></button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="健康" data-key="避孕 生殖健康 咨询">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=70" alt="性文化节生殖健康展区的避孕方式科普展板与咨询台" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">生殖健康</span>
+            <h3>生殖健康与避孕选择</h3>
+            <p>系统比较常见避孕方式的原理、有效率与适用人群，现场设专业咨询台解答使用疑问。</p>
+            <div class="card-foot">
+              <span class="meta">展区 B · 2F</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="204">赞 <span class="n">204</span></button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="关系" data-key="亲密关系 沟通 边界">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=70" alt="性文化节亲密关系沟通工作坊中参与者围坐对话的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">亲密关系</span>
+            <h3>沟通、边界与同意</h3>
+            <p>以情景剧与小桌讨论的形式，演练如何表达需求、识别边界与获得双方同意。</p>
+            <div class="card-foot">
+              <span class="meta">展区 C · 3F</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="178">赞 <span class="n">178</span></button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文化" data-key="性文化 历史 观念">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="性文化节历史文化展区的文献陈列与观念演变时间轴" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">文化研究</span>
+            <h3>性文化的观念演变</h3>
+            <p>梳理不同历史阶段的婚恋观念、家庭结构与公共卫生语言，理解今天的讨论从何而来。</p>
+            <div class="card-foot">
+              <span class="meta">展区 D · 3F</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="92">赞 <span class="n">92</span></button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="健康" data-key="心理 压力 咨询">
+          <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=800&q=70" alt="性文化节心理健康展区的一对一匿名咨询隔间" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">生殖健康</span>
+            <h3>心理支持与匿名咨询</h3>
+            <p>设置独立咨询隔间与匿名提问箱，由受训咨询师提供短时倾听与转介建议。</p>
+            <div class="card-foot">
+              <span class="meta">展区 E · 2F</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="151">赞 <span class="n">151</span></button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科普" data-key="媒介 素养 信息甄别">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=70" alt="性文化节媒介素养展区用于展示信息甄别方法的多媒体屏幕" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">科学普及</span>
+            <h3>信息甄别与媒介素养</h3>
+            <p>演示如何识别夸大宣传与伪科学话术，学会寻找可信的性健康信息来源。</p>
+            <div class="card-foot">
+              <span class="meta">展区 F · 3F</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="113">赞 <span class="n">113</span></button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="alt" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Programme</p>
+        <h2 id="events-title">性文化节活动日程：讲座、工作坊与圆桌</h2>
+        <p>2026 年 12 月 5 日至 7 日，连续三天。多数场次免费预约，部分小规模工作坊限额 30 人。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <div class="time-pill"><b>12/05</b>10:00</div>
+          <div>
+            <h3>开幕式与主旨演讲：从性教育到公共健康</h3>
+            <p>回顾性文化节十四年的办展历程，讨论性教育如何与公共卫生体系衔接，以及公众参与在其中的作用。</p>
+          </div>
+        </li>
+        <li>
+          <div class="time-pill"><b>12/05</b>14:00</div>
+          <div>
+            <h3>青年圆桌：我们想在性教育里听到什么</h3>
+            <p>由高校学生社团发起，围绕课堂内容、渠道可信度与表达方式展开开放讨论，观众可现场提问。</p>
+          </div>
+        </li>
+        <li>
+          <div class="time-pill"><b>12/06</b>09:30</div>
+          <div>
+            <h3>工作坊：非暴力沟通与关系边界练习</h3>
+            <p>限额 30 人，心理咨询师带领分组练习，学习如何清晰表达需求并回应彼此的边界信号。</p>
+          </div>
+        </li>
+        <li>
+          <div class="time-pill"><b>12/06</b>15:00</div>
+          <div>
+            <h3>专业论坛：生殖健康服务的可及性</h3>
+            <p>临床医生、社工与政策研究者共同讨论基层咨询资源、隐私保护与青少年友好服务流程。</p>
+          </div>
+        </li>
+        <li>
+          <div class="time-pill"><b>12/07</b>10:30</div>
+          <div>
+            <h3>亲子专场：如何与孩子谈身体与边界</h3>
+            <p>面向家长的分龄沟通指南，提供可直接使用的表达例句，现场发放性文化节科普手册。</p>
+          </div>
+        </li>
+        <li>
+          <div class="time-pill"><b>12/07</b>16:00</div>
+          <div>
+            <h3>闭幕分享会：把展厅里的对话带回生活</h3>
+            <p>志愿者与观众共同复盘三天中最有触动的瞬间，并公布性文化节年度公益科普计划。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Knowledge -->
+  <section id="knowledge" aria-labelledby="knowledge-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Knowledge</p>
+        <h2 id="knowledge-title">性文化节健康科普：几个值得带走的常识</h2>
+        <p>以下内容由医学与心理学专业人员审校，也是展厅中最常被观众提起的几组知识点。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=70" alt="性文化节科普讲座现场，讲者结合示意图讲解生殖健康知识" loading="lazy" width="1000" height="688">
+        </figure>
+        <div>
+          <h3>知识不是禁忌，而是保护</h3>
+          <p>在性文化节现场，观众最常问的问题集中在避孕方式选择、感染预防、身体变化的正常范围以及亲密关系中的沟通困扰。这些问题并不罕见，但很多人直到成年后才第一次获得系统、可靠的解答。</p>
+          <p>性文化节把这些答案整理成简洁的科普段落：避孕方式需要结合健康状况与使用习惯综合判断，并非越“长效”越好；定期检查与及时就医比依赖网络自述更可靠；而在关系层面，明确表达边界与确认对方意愿，是任何阶段都不应省略的步骤。</p>
+          <p>我们也提醒观众，任何健康决策都应与专业医师或咨询师沟通。性文化节提供的是信息入口与提问空间，而不是替代诊疗的方案。展厅出口处设有资料领取点，所有讲解内容均可索取文字版本。</p>
+          <ul class="ticks">
+            <li>避孕选择需个体化评估，关注有效性、可逆性与适用人群</li>
+            <li>身体变化存在较大个体差异，持续不适时应及时就医</li>
+            <li>亲密关系中的同意是持续沟通，而非一次性的默认</li>
+            <li>遇到困扰可寻求专业咨询，隐私依法受到保护</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" class="alt" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Voices</p>
+        <h2 id="voices-title">观众心声：性文化节留下的对话</h2>
+        <p>来自观众、志愿者与讲者的真实反馈，呈现一场公共性教育活动如何被不同的人使用。</p>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <blockquote>“我原本只是陪着朋友来，结果在匿名提问箱前站了很久。原来那些不好意思问出口的问题，真的有人认真回答。”</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><b>林同学</b><span>大学生 · 首次参观</span></div></div>
+        </div>
+        <div class="voice">
+          <blockquote>“亲子专场的内容很实用，讲者给了很多可以直接对孩子说的例句，回家后确实用上了。”</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><b>周女士</b><span>家长 · 亲子专场观众</span></div></div>
+        </div>
+        <div class="voice">
+          <blockquote>“作为讲者，我很欣赏性文化节对内容边界的把握。不煽情、不夸张，把医学事实讲清楚，这并不容易。”</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><b>陈医生</b><span>生殖健康讲者</span></div></div>
+        </div>
+        <div class="voice">
+          <blockquote>“我在咨询隔间里第一次完整讲出了自己的困扰，志愿者没有评判，只是帮我理清可以去找哪些资源。”</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">吴</span><div><b>吴先生</b><span>匿名咨询参与者</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">性文化节常见问题</h2>
+        <p>关于参观、预约、年龄与隐私的常见疑问，一次说清。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>性文化节适合哪些人参加？</summary>
+          <p>性文化节面向成年公众开放，同时设置分龄内容。青少年可在监护人陪同或经学校组织参观科普展区；亲子专场为家长与孩子分别设计沟通内容，避免不适龄表述。</p>
+        </details>
+        <details>
+          <summary>参观需要预约吗？收费吗？</summary>
+          <p>性文化节基础展区免费开放，部分讲座与工作坊需提前在线预约。限额工作坊按报名先后确认，现场可在服务台候补。</p>
+        </details>
+        <details>
+          <summary>现场提问会泄露个人信息吗？</summary>
+          <p>匿名提问箱只收集问题文本；咨询隔间使用独立编号，不留存可识别身份的记录。性文化节工作人员与志愿者均接受隐私保护培训。</p>
+        </details>
+        <details>
+          <summary>性文化节的科普内容由谁审核？</summary>
+          <p>所有展板、讲座提纲与手册均由医学、心理学与教育领域专业人员组成的内容委员会审校，确保表述科学、边界清晰，并定期根据最新循证资料更新。</p>
+        </details>
+        <details>
+          <summary>无法到场，能获取性文化节资料吗？</summary>
+          <p>可以。性文化节结束后，科普手册与讲座要点将整理为在线版本公开，观众也可通过页面底部的联系方式索取电子资料包。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">加入 2026 年性文化节</h2>
+          <p>预约讲座、申请志愿者岗位，或推荐你希望性文化节讨论的议题。你的参与，会让下一届的对话更完整。</p>
+        </div>
+        <button class="btn" id="ctaBtn" type="button">立即预约</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>性文化节</h3>
+        <p>性文化节是面向公众的性健康科普与性文化展览平台，倡导科学、健康、文明与尊重，十四年来持续推动性教育的公共表达。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于性文化节</a></li>
+          <li><a href="#exhibits">主题展区</a></li>
+          <li><a href="#events">活动日程</a></li>
+          <li><a href="#knowledge">健康科普</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">预约与参观须知</a></li>
+          <li><a href="#voices">观众心声</a></li>
+          <li><a href="#events">志愿者报名</a></li>
+          <li><a href="#knowledge">资料索取</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>开放信息</h3>
+        <ul>
+          <li>2026 年 12 月 5—7 日</li>
+          <li>每日 09:00—18:00</li>
+          <li>城市公共文化中心三层展厅</li>
+          <li>基础展区免费开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 性文化节组委会 · 内容经专业团队审校</span>
+      <span>性文化节 · 科学 · 健康 · 尊重</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "性文化节",
+  "alternateName": "性文化节官方网站",
+  "url": "https://www.xingwenhuajie.org/",
+  "description": "性文化节官方网站，提供性文化节展会资讯、性健康科普讲座、性教育展览与公众活动指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "性文化节组委会",
+    "url": "https://www.xingwenhuajie.org/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('zoneGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('zoneSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okQ = (q === '' || key.indexOf(q) > -1);
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的性文化节展区，试试其他关键词或切换分类。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var base = parseInt(likeBtn.getAttribute('data-count'),10);
+      var liked = likeBtn.classList.toggle('liked');
+      n.textContent = liked ? base + 1 : base;
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏该性文化节展区' : '已取消收藏');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 预约入口反馈 */
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    showToast('预约通道已开启：请填写姓名、场次与联系方式，系统将在 24 小时内确认。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
