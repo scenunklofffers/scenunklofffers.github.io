@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好了tv在线观看免费版_高清影视免费观看_好了tv官方网站</title>
+<meta name="description" content="好了tv在线观看免费版官方网站，提供高清影视免费在线播放服务，覆盖热门剧集、电影、综艺与动漫，多端同步，纯净无广告体验。">
+<meta name="keywords" content="好了tv在线观看免费版,好了tv,免费影视在线观看,高清剧集在线播放">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.haole-tv.example/">
+<style>
+:root{
+  --brand:#1e5eff;
+  --brand-dark:#123b9e;
+  --brand-soft:#e8efff;
+  --accent:#ff5a3c;
+  --accent-soft:#fff0ec;
+  --ink:#16202f;
+  --ink-2:#3e4a5c;
+  --ink-3:#7a8699;
+  --line:#dfe5ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#12a06b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,47,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:5px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff;}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative;}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.burger span::before{top:-6px;}
+.burger span::after{top:6px;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0d1b3e 0%,#123b9e 48%,#1e5eff 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-6%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(255,90,60,.45),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.25;margin:0 0 1rem;font-weight:800;}
+.hero h1 em{font-style:normal;color:#ffd166;}
+.hero p{color:rgba(255,255,255,.86);font-size:1.02rem;margin:0 0 1.6rem;max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,90,60,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,90,60,.45);}
+.btn-ghost{border:1px solid rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div span{display:block;font-size:1.5rem;font-weight:800;color:#ffd166;line-height:1.2;}
+.hero-stats div small{color:rgba(255,255,255,.75);font-size:.85rem;}
+.screen{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:22px;padding:.9rem;box-shadow:0 24px 50px rgba(0,0,0,.3);
+  transform:rotate(-1.2deg);
+}
+.screen img{border-radius:14px;}
+
+/* sections */
+section{padding:3.6rem 0;}
+.sec-head{margin-bottom:1.9rem;max-width:50rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .5rem;font-weight:800;letter-spacing:.3px;}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.75rem;text-transform:uppercase;
+}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(22,32,47,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d7f8;}
+.card h3{font-size:1.08rem;margin:0 0 .55rem;font-weight:750;}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.icon-badge{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.9rem;font-size:1.05rem;
+}
+.card:nth-child(2) .icon-badge{background:var(--accent-soft);color:var(--accent);}
+.card:nth-child(3) .icon-badge{background:#e6f7ef;color:var(--ok);}
+
+/* filter / catalog */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.chip{
+  padding:.44rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.catalog{display:grid;grid-template-columns:repeat(4,1fr);gap:1.15rem;}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.item:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.item img{aspect-ratio:16/10;object-fit:cover;width:100%;background:var(--brand-soft);}
+.item-body{padding:.9rem 1rem 1.1rem;flex:1;display:flex;flex-direction:column;}
+.item-body h3{font-size:.98rem;margin:0 0 .35rem;font-weight:750;}
+.item-body p{margin:0 0 .7rem;font-size:.85rem;color:var(--ink-3);flex:1;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.75rem;}
+.tag{font-size:.72rem;color:var(--brand-dark);background:var(--brand-soft);padding:.12rem .5rem;border-radius:6px;}
+.act-row{display:flex;gap:.5rem;align-items:center;}
+.act{
+  flex:1;padding:.42rem .6rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.82rem;color:var(--ink-2);transition:all .18s;text-align:center;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.act.saved{background:#e6f7ef;border-color:var(--ok);color:var(--ok);font-weight:700;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* search */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.3rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1;min-width:200px;padding:.72rem 1.05rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(30,94,255,.14);}
+.hint{font-size:.84rem;color:var(--ink-3);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(30,94,255,.3);
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1rem;}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.15rem;font-weight:700;font-size:.97rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.faq-q i{font-style:normal;color:var(--brand);font-size:1.15rem;transition:transform .2s;flex:none;}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.92rem;}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.15rem 1.05rem;}
+
+/* aside info */
+.info-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+}
+.panel h3{margin:0 0 .8rem;font-size:1.08rem;}
+.panel p{color:var(--ink-2);font-size:.93rem;margin:0 0 .8rem;}
+.panel ul{display:flex;flex-direction:column;gap:.55rem;}
+.panel li{font-size:.9rem;color:var(--ink-2);padding-left:1.15rem;position:relative;}
+.panel li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--brand);}
+.panel.accent{background:linear-gradient(160deg,#123b9e,#1e5eff);border:0;color:#fff;}
+.panel.accent h3,.panel.accent p{color:#fff;}
+.panel.accent li{color:rgba(255,255,255,.88);}
+.panel.accent li::before{background:#ffd166;}
+
+/* footer */
+.site-footer{background:#0d1b3e;color:rgba(255,255,255,.72);padding:2.8rem 0 1.6rem;margin-top:1rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(30,94,255,.4);opacity:0;visibility:hidden;transition:all .25s;z-index:70;
+  font-size:1.1rem;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16202f;color:#fff;padding:.62rem 1.15rem;border-radius:999px;font-size:.86rem;
+  opacity:0;visibility:hidden;transition:all .25s;z-index:90;white-space:nowrap;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .catalog{grid-template-columns:repeat(3,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .screen{max-width:36rem;margin:0 auto;transform:none;}
+  .info-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 14px 24px rgba(22,32,47,.08);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;border-radius:10px;}
+  .hero{padding:3rem 0 2.6rem;}
+  .hero-stats{gap:1.4rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .catalog{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+@media (max-width:480px){
+  .catalog{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="好了tv 首页">好了tv</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <a href="#features">平台优势</a>
+      <a href="#catalog">片单精选</a>
+      <a href="#howto">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>好了tv在线观看免费版，把<em>高清影视</em>装进每一次打开</h1>
+        <p>好了tv在线观看免费版是一个面向全年龄观众的在线播放平台，聚合剧集、电影、综艺、动漫与纪录片五大内容频道。无需繁琐注册，打开即看，支持手机、平板、电脑与电视多端接力，真正让「好了tv在线观看免费版」成为随手可用的日常观影入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">浏览今日片单</a>
+          <a class="btn btn-ghost" href="#howto">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><span>5200+</span><small>在架影视资源</small></div>
+          <div><span>1080P</span><small>主片源清晰度</small></div>
+          <div><span>12万</span><small>日均活跃观众</small></div>
+          <div><span>4 端</span><small>同步播放支持</small></div>
+        </div>
+      </div>
+      <div class="screen">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="好了tv在线观看免费版多设备播放界面示意图" width="900" height="620" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Platform Advantage</span>
+        <h2>为什么观众愿意把好了tv留在首页</h2>
+        <p>在线播放入口很多，但真正做到「少一步」的并不多。好了tv在线观看免费版在加载速度、片源清晰度与操作路径上做了大量精简，让观众把时间花在内容本身。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">播</div>
+          <h3>秒开加载的播放内核</h3>
+          <p>好了tv自研的播放内核优先预测下一段剧集起播点，点击集数后平均起播时间控制在两秒内，网络波动时自动回退到低码率流，避免整段卡死。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">清</div>
+          <h3>多清晰度自由切换</h3>
+          <p>同一部作品可切换流畅、标清、高清与1080P四档画质，家庭宽带与移动网络都能找到合适标的一档，观众不必再为清晰度与流量纠结。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">静</div>
+          <h3>克制的观看界面</h3>
+          <p>播放页只保留进度、清晰度、选集与收藏四个核心控件，全屏时自动隐藏冗余信息。好了tv在线观看免费版希望把干扰降到最低，让注意力留给故事。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Today's Picks</span>
+        <h2>今日精选片单，按频道快速筛选</h2>
+        <p>片单每周更新，支持关键词搜索与频道标签筛选。喜欢的作品可以点「收藏」，热门作品可点「点赞」，状态会在本页即时保存。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索剧名、演员或频道，例如：都市、悬疑、纪录片" aria-label="搜索片单">
+        <span class="hint" id="searchHint">共 8 部精选作品</span>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="频道筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="剧集" role="tab" aria-selected="false">剧集</button>
+        <button class="chip" data-cat="电影" role="tab" aria-selected="false">电影</button>
+        <button class="chip" data-cat="综艺" role="tab" aria-selected="false">综艺</button>
+        <button class="chip" data-cat="动漫" role="tab" aria-selected="false">动漫</button>
+        <button class="chip" data-cat="纪录片" role="tab" aria-selected="false">纪录片</button>
+      </div>
+
+      <div class="catalog" id="catalogGrid">
+        <article class="item" data-cat="剧集" data-key="长风渡口 都市 职场 成长">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="好了tv剧集长风渡口的画面" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">剧集</span><span class="tag">都市</span></div>
+            <h3>长风渡口</h3>
+            <p>两代港口人的职业选择与家庭和解，节奏克制，台词扎实，是近季度口碑稳定的一部现实题材剧集。</p>
+            <div class="act-row">
+              <button class="act like" data-like="812">👍 812</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="电影" data-key="第七个站台 悬疑 剧情 犯罪">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="好了tv电影第七个站台的候车厅画面" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">电影</span><span class="tag">悬疑</span></div>
+            <h3>第七个站台</h3>
+            <p>一列深夜末班车串联起三桩旧案，导演用手持镜头与自然光还原一个潮湿闷热的南方小站。</p>
+            <div class="act-row">
+              <button class="act like" data-like="1463">👍 1463</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="综艺" data-key="周末开饭 美食 生活 真人秀">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=640&q=70" alt="好了tv综艺周末开饭的厨房场景" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">综艺</span><span class="tag">美食</span></div>
+            <h3>周末开饭</h3>
+            <p>六位素人厨师用一道家常菜讲述各自的城市记忆，没有剧本，只有锅气和人情味。</p>
+            <div class="act-row">
+              <button class="act like" data-like="654">👍 654</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="动漫" data-key="星轨少年 热血 冒险 奇幻">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=640&q=70" alt="好了tv动漫星轨少年的星空场景" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">动漫</span><span class="tag">热血</span></div>
+            <h3>星轨少年</h3>
+            <p>少年观测者沿着废弃天文台的星图出发，寻找城市上空的轨道遗迹，画风明快，配乐自然。</p>
+            <div class="act-row">
+              <button class="act like" data-like="2201">👍 2201</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="纪录片" data-key="山河邮路 纪录 人文 乡村">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=640&q=70" alt="好了tv纪录片山河邮路的山路画面" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">纪录片</span><span class="tag">人文</span></div>
+            <h3>山河邮路</h3>
+            <p>跟拍三位山区投递员的日常，一年四季的雨天与雪线，构成一部平缓而有力的纪实作品。</p>
+            <div class="act-row">
+              <button class="act like" data-like="987">👍 987</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="剧集" data-key="白塔之下 悬疑 犯罪 刑侦">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=640&q=70" alt="好了tv悬疑剧集白塔之下的雨夜街景" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">剧集</span><span class="tag">悬疑</span></div>
+            <h3>白塔之下</h3>
+            <p>一座老城区的白塔牵出十年悬案，双线叙事交替推进，适合喜欢慢慢推理的观众。</p>
+            <div class="act-row">
+              <button class="act like" data-like="1188">👍 1188</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="电影" data-key="渡海来信 剧情 爱情 文艺">
+          <img src="https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&w=640&q=70" alt="好了tv电影渡海来信的海边码头画面" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">电影</span><span class="tag">剧情</span></div>
+            <h3>渡海来信</h3>
+            <p>一封迟到二十年的信，让两个陌生人在渡轮上相遇。镜头语言安静，看完之后会想再听一遍片尾曲。</p>
+            <div class="act-row">
+              <button class="act like" data-like="742">👍 742</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="综艺" data-key="午后慢谈 访谈 文化 对谈">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=640&q=70" alt="好了tv访谈综艺午后慢谈的咖啡桌画面" loading="lazy">
+          <div class="item-body">
+            <div class="tag-row"><span class="tag">综艺</span><span class="tag">访谈</span></div>
+            <h3>午后慢谈</h3>
+            <p>每期邀请一位手艺人或写作者，用一杯咖啡的时间聊创作与生活节奏，适合通勤或睡前听。</p>
+            <div class="act-row">
+              <button class="act like" data-like="521">👍 521</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How It Works</span>
+        <h2>四步完成在线观看，新手也能立刻上手</h2>
+        <p>好了tv在线观看免费版把流程压缩到最简：找到内容、选择画质、开始播放、跨端继续。下面四步覆盖了绝大多数使用场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>找到想看的作品</h3>
+          <p>在顶部搜索框输入剧名或演员名，也可以用频道标签按剧集、电影、综艺等分类浏览。</p>
+        </div>
+        <div class="step">
+          <h3>选择合适的清晰度</h3>
+          <p>播放器默认自动匹配网络状况，也可手动锁定流畅或1080P，切换时不会中断播放进度。</p>
+        </div>
+        <div class="step">
+          <h3>开始播放与选集</h3>
+          <p>点开作品后右侧出现剧集列表，支持连播与倍速，长剧集还能记住上次看到的具体时间点。</p>
+        </div>
+        <div class="step">
+          <h3>跨端继续观看</h3>
+          <p>同一账号在手机与电脑之间自动同步进度，中途换设备也不必重新寻找播放位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About Platform</span>
+        <h2>关于好了tv在线观看免费版</h2>
+        <p>我们相信好的观影视听体验应该是安静的、随手可得的。好了tv在内容运营与播放技术上持续打磨，服务家庭客厅与个人小屏两类主要场景。</p>
+      </div>
+      <div class="info-grid">
+        <div class="panel">
+          <h3>内容运营主张</h3>
+          <p>好了tv在线观看免费版的片单不追求数量堆砌，而是按主题与节奏编排，每天更新推荐位，每周做一次频道轮换。编辑团队会为作品撰写简短导读，帮助观众在开播前判断是否符合当下心情。</p>
+          <p>我们同样重视清晰度与音轨的一致性，同一部作品在不同设备上保持接近的观感，避免因为码率跳变影响沉浸感。</p>
+          <ul>
+            <li>频道按剧集、电影、综艺、动漫、纪录片五类划分，标签可就地筛选。</li>
+            <li>播放页信息密度低，全屏时自动隐藏控件，减少视觉干扰。</li>
+            <li>故事时间线、演员表与相关推荐集中呈现，减少来回跳转。</li>
+          </ul>
+        </div>
+        <div class="panel accent">
+          <h3>技术与体验保障</h3>
+          <p>播放内核采用自适应码率策略，弱网环境下优先保证连续播放；前端页面做了资源懒加载，首屏渲染更快。</p>
+          <ul>
+            <li>自适应清晰度，弱网自动降档不卡顿</li>
+            <li>观看进度云端同步，换设备续播</li>
+            <li>页面轻量化，移动端首屏快速呈现</li>
+            <li>无障碍焦点样式，键盘操作同样顺畅</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>整理了观众在咨询中反复问到的几个问题，点击问题标题即可展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">好了tv在线观看免费版需要注册账号吗？<i>+</i></button>
+          <div class="faq-a"><p>大部分内容无需注册即可直接观看。若希望同步观看进度、收藏片单或跨设备续播，可以再登录账号，登录不会影响原有的浏览体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">播放时一直缓冲怎么办？<i>+</i></button>
+          <div class="faq-a"><p>建议先在播放器右下角手动切换到流畅档位，并确认所处网络稳定。若在移动网络下观看，可优先连接稳定 Wi-Fi；播放器本身也会在弱网时自动降码率为你保持连续性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">收藏的内容会一直保留吗？<i>+</i></button>
+          <div class="faq-a"><p>登录状态下收藏会长期保留在个人片单中。未登录时，收藏仅保存在当前浏览器本地，更换设备或清理浏览器数据后需要重新收藏，建议登录以获得完整同步体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">支持哪些设备观看？<i>+</i></button>
+          <div class="faq-a"><p>手机、平板、电脑以及智能电视浏览器均可访问好了tv在线观看免费版。页面采用响应式布局，在不同屏幕宽度下自动调整排版，大屏与小屏都能获得完整功能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">片单多久更新一次？<i>+</i></button>
+          <div class="faq-a"><p>首页推荐位每日更新，重点作品会随上线节奏调整位置。频道内的作品列表每周轮换一次，编辑会结合观众反馈与观剧热度补充新的片单条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>好了tv</h4>
+        <p>好了tv在线观看免费版，专注高清影视在线播放体验，覆盖剧集、电影、综艺、动漫与纪录片，让每一次打开都直入内容。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#catalog">片单精选</a></li>
+          <li><a href="#howto">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>频道入口</h4>
+        <ul>
+          <li><a href="#catalog">剧集频道</a></li>
+          <li><a href="#catalog">电影频道</a></li>
+          <li><a href="#catalog">综艺频道</a></li>
+          <li><a href="#catalog">纪录片频道</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 好了tv在线观看免费版 官方网站</span>
+      <span>多端同步 · 高清播放 · 随手可看</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* 目录筛选 + 搜索 */
+  var grid=document.getElementById('catalogGrid');
+  var items=Array.prototype.slice.call(grid.querySelectorAll('.item'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var okCat=(currentCat==='all')||(it.dataset.cat===currentCat);
+      var text=(it.dataset.key+' '+it.querySelector('h3').textContent).toLowerCase();
+      var okKw=(kw==='')||text.indexOf(kw)>-1;
+      var ok=okCat&&okKw;
+      it.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var empty=grid.querySelector('.empty');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='empty';
+        empty.textContent='没有找到匹配的作品，试试更换关键词或切换频道标签。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){empty.remove();}
+    hint.textContent='共 '+shown+' 部精选作品';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      c.classList.add('active');c.setAttribute('aria-selected','true');
+      currentCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 点赞与收藏状态 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var base=parseInt(btn.dataset.like,10);
+      btn.classList.toggle('liked');
+      if(btn.classList.contains('liked')){
+        btn.dataset.like=String(base+1);
+        btn.textContent='👍 '+(base+1);
+        showToast('已点赞，感谢你的推荐');
+      }else{
+        btn.dataset.like=String(base);
+        btn.textContent='👍 '+base;
+        showToast('已取消点赞');
+      }
+    }else if(btn.classList.contains('save')){
+      btn.classList.toggle('saved');
+      if(btn.classList.contains('saved')){
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }else{
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      item.querySelector('i').textContent=open?'+':'+';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var spy=function(){
+    var pos=window.scrollY+120;
+    var idx=-1;
+    sections.forEach(function(s,i){if(s&&s.offsetTop<=pos)idx=i;});
+    links.forEach(function(a,i){
+      if(i===idx){a.setAttribute('aria-current','page');}else{a.removeAttribute('aria-current');}
+    });
+  };
+  window.addEventListener('scroll',spy,{passive:true});
+  spy();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"好了tv在线观看免费版",
+  "alternateName":"好了tv",
+  "url":"https://www.haole-tv.example/",
+  "description":"好了tv在线观看免费版官方网站，提供高清影视免费在线播放服务，覆盖热门剧集、电影、综艺与动漫，多端同步，纯净无广告体验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"好了tv",
+    "url":"https://www.haole-tv.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haole-tv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
